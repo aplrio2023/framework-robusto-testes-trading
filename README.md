@@ -1,0 +1,1 @@
+# framework-robusto-testes-trading
